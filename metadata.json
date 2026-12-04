@@ -1,0 +1,6 @@
+{
+  "name": "ETHOS GYM — Gestión Inteligente",
+  "description": "Sistema integral de gestión inteligente multi-sucursal para ETHOS GYM: control biométrico, membresías, WhatsApp, caja, inventario de suplementos e inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
